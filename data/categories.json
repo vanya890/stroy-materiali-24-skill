@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-17T13:18:29+00:00",
-  "feed_date": "2026-11-17T16:18:26+03:00",
+  "generated_at": "2026-11-24T14:49:55+00:00",
+  "feed_date": "2026-11-24T17:49:53+03:00",
   "count": 98,
   "tree": [
     {
@@ -9,7 +9,7 @@
       "parent_id": "",
       "path": "Все товары",
       "direct_count": 105,
-      "product_count": 1521,
+      "product_count": 1516,
       "price_min": 2,
       "price_max": 20000,
       "children": [
@@ -884,7 +884,7 @@
           "path": "Все товары / Грунтовка. Бетоноконтакт",
           "direct_count": 8,
           "product_count": 8,
-          "price_min": 150,
+          "price_min": 250,
           "price_max": 2900,
           "children": []
         },
@@ -971,8 +971,8 @@
           "name": "Метизы. Крепёж",
           "parent_id": "21374777",
           "path": "Все товары / Метизы. Крепёж",
-          "direct_count": 68,
-          "product_count": 68,
+          "direct_count": 63,
+          "product_count": 63,
           "price_min": 3,
           "price_max": 1400,
           "children": []
