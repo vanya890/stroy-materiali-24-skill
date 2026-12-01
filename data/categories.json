@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-24T14:49:55+00:00",
-  "feed_date": "2026-11-24T17:49:53+03:00",
-  "count": 98,
+  "generated_at": "2026-12-01T22:33:56+00:00",
+  "feed_date": "2026-12-02T01:33:54+03:00",
+  "count": 97,
   "tree": [
     {
       "id": "21374777",
@@ -9,7 +9,7 @@
       "parent_id": "",
       "path": "Все товары",
       "direct_count": 105,
-      "product_count": 1516,
+      "product_count": 1510,
       "price_min": 2,
       "price_max": 20000,
       "children": [
@@ -18,8 +18,8 @@
           "name": "Пенопласт",
           "parent_id": "21374777",
           "path": "Все товары / Пенопласт",
-          "direct_count": 18,
-          "product_count": 18,
+          "direct_count": 19,
+          "product_count": 19,
           "price_min": 60,
           "price_max": 1400,
           "children": []
@@ -364,9 +364,9 @@
           "parent_id": "21374777",
           "path": "Все товары / Монтажные пены. Герметики",
           "direct_count": 4,
-          "product_count": 28,
+          "product_count": 29,
           "price_min": 150,
-          "price_max": 1500,
+          "price_max": 2000,
           "children": [
             {
               "id": "24039714",
@@ -406,10 +406,10 @@
               "name": "Герметики",
               "parent_id": "23400762",
               "path": "Все товары / Монтажные пены. Герметики / Герметики",
-              "direct_count": 14,
-              "product_count": 14,
+              "direct_count": 15,
+              "product_count": 15,
               "price_min": 200,
-              "price_max": 1500,
+              "price_max": 2000,
               "children": []
             }
           ]
@@ -419,21 +419,10 @@
           "name": "Металлопрокат",
           "parent_id": "21374777",
           "path": "Все товары / Металлопрокат",
-          "direct_count": 50,
-          "product_count": 50,
+          "direct_count": 47,
+          "product_count": 47,
           "price_min": 18,
           "price_max": 1530,
-          "children": []
-        },
-        {
-          "id": "23513900",
-          "name": "Доставка",
-          "parent_id": "21374777",
-          "path": "Все товары / Доставка",
-          "direct_count": 5,
-          "product_count": 5,
-          "price_min": null,
-          "price_max": null,
           "children": []
         },
         {

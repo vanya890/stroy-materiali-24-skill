@@ -6,12 +6,12 @@
   "currency": "RUB",
   "source": "https://stroy-materiali-24.ru/marketplace/101282.xml",
   "source_note": "скачано из сети",
-  "feed_date": "2026-11-24T17:49:53+03:00",
-  "generated_at": "2026-11-24T14:49:55+00:00",
-  "offers": 1538,
-  "categories": 98,
+  "feed_date": "2026-12-02T01:33:54+03:00",
+  "generated_at": "2026-12-01T22:33:56+00:00",
+  "offers": 1532,
+  "categories": 97,
   "price_min": 2,
   "price_max": 20000,
-  "available_true": 1538,
-  "images": 3510
+  "available_true": 1532,
+  "images": 3598
 }
